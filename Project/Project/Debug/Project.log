@@ -1,0 +1,10 @@
+﻿  ProjectGraph.cpp
+C:\Users\HP\Desktop\19I-0600_19I-1716\Project\Project\ProjectGraph.cpp(473,48): warning C4018: '>': signed/unsigned mismatch
+  Queue.cpp
+  Source.cpp
+  Generating Code...
+C:\Users\HP\Desktop\19I-0600_19I-1716\Project\Project\List.h(72): warning C4715: 'List<int>::get': not all control paths return a value
+C:\Users\HP\Desktop\19I-0600_19I-1716\Project\Project\List.h(72): warning C4715: 'List<ProjectGraph::attribStruct>::get': not all control paths return a value
+C:\Users\HP\Desktop\19I-0600_19I-1716\Project\Project\List.h(72): warning C4715: 'List<List<int> *>::get': not all control paths return a value
+LINK : warning LNK4075: ignoring '/INCREMENTAL' due to '/FORCE' specification
+  Project.vcxproj -> C:\Users\HP\Desktop\19I-0600_19I-1716\Project\Debug\Project.exe
